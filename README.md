@@ -1,4 +1,5 @@
 # Expense Manager — public pages
 
-Home, privacy policy, terms and security pages for Expense Manager by FX2, published with GitHub Pages at
-https://fx2ltd.github.io/expense-manager-dist/ . The application's source is private.
+The public website of Expense Manager by FX2 (home, features, get the app, support, account deletion,
+privacy, terms, security), published with GitHub Pages at https://fx2ltd.github.io/expense-manager-dist/ .
+The application's source is private.
